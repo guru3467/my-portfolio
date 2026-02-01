@@ -1,0 +1,199 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body - dark theme */
+body {
+  font-family: Arial, sans-serif;
+  background: #000;
+  color: #fff;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+/* Navigation bar */
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111;
+  color: #ffd700; /* Yellow accent */
+  padding: 15px 30px;
+  border-radius: 8px;
+}
+
+header nav a {
+  color: #ffd700;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: color 0.3s;
+}
+
+header nav a:hover {
+  color: #fff;
+}
+
+/* Main heading with floating animation */
+h1 {
+  text-align: center;
+  margin: 30px 0;
+  color: #ffd700;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0); }
+}
+
+/* Container for table, list, and image in a row */
+.section-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: space-around;
+  align-items: flex-start;
+}
+
+/* Table styling */
+table {
+  background: #111;
+  border-collapse: collapse;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #333;
+}
+
+th {
+  background: #222;
+  color: #ffd700;
+}
+
+tbody tr:hover {
+  background: #222;
+}
+
+/* Article styling */
+article {
+  margin-top: 20px;
+  background: #111;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Image styling - rectangular */
+img {
+  display: block;
+  max-width: 300px;
+  height: auto;
+  border-radius: 8px; /* rectangular with slight rounding */
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+/* Aside styling - list of skills */
+aside {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+aside span {
+  background: #222;
+  color: #ffd700;
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+
+/* Footer with scrolling text */
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #111;
+  color: #ffd700;
+  overflow: hidden;
+  height: 40px;
+}
+
+footer span {
+  display: inline-block;
+  padding-left: 100%;
+  white-space: nowrap;
+  animation: scroll 15s linear infinite;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+/* NEW: Terms and Conditions section */
+.terms {
+  margin: 40px 0;
+  background: #111;
+  padding: 20px;
+  border-radius: 8px;
+  color: #ffd700;
+}
+
+/* NEW: Hire Me form styling */
+.hire-me {
+  margin: 40px 0 80px;
+  background: #111;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.hire-me h2 {
+  color: #ffd700;
+  margin-bottom: 20px;
+}
+
+.hire-me form {
+  display: flex;
+  flex-direction: column;
+}
+
+.hire-me label {
+  margin: 10px 0 5px;
+  color: #fff;
+}
+
+.hire-me input[type="text"],
+.hire-me input[type="tel"],
+.hire-me textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background: #222;
+  color: #fff;
+}
+
+.hire-me input[type="checkbox"] {
+  margin-right: 10px;
+}
+
+.hire-me button {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  background: #ffd700;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.hire-me button:hover {
+  background: #e6c200;
+}
